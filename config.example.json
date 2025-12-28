@@ -1,0 +1,61 @@
+{
+  "BORGSHELL_VERSION": "2.0.0",
+  "BORGSHELL_ARCHIVES": "~/.config/borgshell/archives/",
+  "BORGSHELL_DEFAULT_PORT": 22,
+  "BORGSHELL_DEFAULT_KEY_PATH": "/home/user/.config/borg",
+  "BORGSHELL_DEFAULT_RETENTION": {
+    "keep_last": 5,
+    "keep_daily": 7,
+    "keep_weekly": 4,
+    "keep_monthly": 6,
+    "keep_yearly": 2
+  },
+  "BORGSHELL_DEFAULT_COMPRESSION": {
+    "algorithm": "zstd",
+    "level": 6
+  },
+  "BORGSHELL_DEFAULT_CHUNKER_PARAMS": {
+    "min_chunk_size": 4194304,
+    "max_chunk_size": 4194304,
+    "hash_mask_bits": 21,
+    "hash_window_size": 4095
+  },
+  "BORGSHELL_DEFAULT_OPTIONS": {
+    "checkpoint_interval": 1800,
+    "lock_wait": 10,
+    "remote_path": null,
+    "umask": "0077",
+    "one_file_system": false,
+    "numeric_ids": false,
+    "atime": false,
+    "ctime": false,
+    "exclude_caches": true,
+    "exclude_if_present": ".nobackup",
+    "keep_exclude_tags": false,
+    "noatime": true,
+    "nobsdflags": false,
+    "noflags": false,
+    "read_special": false,
+    "show_rc": true,
+    "stats": true,
+    "verbose": false,
+    "warning": true,
+    "error": true,
+    "info": true,
+    "debug": false,
+    "debug_topics": null
+  },
+  "BORGSHELL_DEFAULT_PRUNE_OPTIONS": {
+    "dry_run": false,
+    "list": false,
+    "save_space": false,
+    "stats": true
+  },
+  "BORGSHELL_DEFAULT_CHECK_OPTIONS": {
+    "verify_data": false,
+    "repair": false,
+    "save_space": false,
+    "last": 1
+  }
+}
+

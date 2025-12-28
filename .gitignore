@@ -1,0 +1,74 @@
+# Config files with sensitive data
+*.json
+!config.example.json
+!package.json
+!tsconfig.json
+.config/borgshell/*.json
+~/.config/borgshell/*.json
+
+# Borg keys and sensitive files
+*.key
+*.keyfile
+*.passphrase
+*.secret
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+*~
+
+# Python (if used)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Shell script artifacts
+*.sh~
+*.bash~
+
+# Backup files
+*.orig
+*.rej
+
+# Reference material
+reference material/
+

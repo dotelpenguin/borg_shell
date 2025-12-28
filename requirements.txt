@@ -1,0 +1,11 @@
+# BorgShell Dependencies
+# Python 3.11+ required
+
+# UI Framework
+textual>=0.40.0
+rich>=13.0.0
+
+# Note: tkinter is included with Python on most systems
+# On Windows, it's typically available by default
+# On Linux, install python3-tkinter package if needed
+
